@@ -1,0 +1,19 @@
+# base
+ok: "OK"
+error: "Error"
+phone_bottom_next: "Next"
+
+# phone_screen
+phone_error: "Incorrect phone format. The number is incomplete."
+
+# password_screen
+password_input: "Enter the password"
+password_error: "Invalid password"
+
+# pin_screen
+pin_input: "Enter the PIN"
+
+# registration_screen
+registration_bottom: "Register"
+registration_fcs: "FCS"
+registration_password: "Password"

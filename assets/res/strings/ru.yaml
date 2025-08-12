@@ -1,0 +1,19 @@
+# base
+ok: "ОК"
+error: "Ошибка"
+phone_bottom_next: "Далее"
+
+# phone_screen
+phone_error: "Неверный формат телефонного номера. Номер указан не полностью."
+
+# password_screen
+password_input: "Введите пароль"
+password_error: "Неверный пароль"
+
+# pin_screen
+pin_input: "Введите PIN"
+
+# registration_screen
+registration_bottom: "Зарегистрироваться"
+registration_fcs: "ФИО"
+registration_password: "Пароль"
